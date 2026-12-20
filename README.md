@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="Belsia, independent developer" />
+<img src="banner.svg" width="100%" alt="Belsia, independent developer" />
 
 <div align="center">
 
@@ -10,7 +10,7 @@
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="divider.svg" width="100%" alt="" />
 
 ## About
 
@@ -19,7 +19,7 @@
 | **EN** | I build custom protocols, full-stack web apps, games, security tools and systems software, alone and from scratch. Protocol, backend, interface and deploy are all mine. |
 | **KR** | 커스텀 프로토콜, 풀스택 웹앱, 게임, 보안 도구, 시스템 소프트웨어를 혼자서 처음부터 만듭니다. 프로토콜, 백엔드, 인터페이스, 배포까지 전부 직접 합니다. |
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="divider.svg" width="100%" alt="" />
 
 ## Projects
 
@@ -30,15 +30,15 @@
 
 </div>
 
-**Self-DNS** is coming soon: fast, secure DNS you host yourself.
+**Self-DNS** is HERE: fast, secure DNS you host yourself.
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="divider.svg" width="100%" alt="" />
 
 ## Stack
 
-<img src="assets/stack.svg" width="100%" alt="Python, Java, TypeScript, JavaScript, Node.js, Swift, Go, HTML, CSS, Docker, Linux, Git, GitHub, Actions" />
+<img src="stack.svg" width="100%" alt="Python, Java, TypeScript, JavaScript, Node.js, Swift, Go, HTML, CSS, Docker, Linux, Git, GitHub, Actions" />
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="divider.svg" width="100%" alt="" />
 
 ## Activity
 
@@ -65,7 +65,7 @@
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="divider.svg" width="100%" alt="" />
 
 ## Contact
 
@@ -77,4 +77,4 @@
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="divider.svg" width="100%" alt="" />
