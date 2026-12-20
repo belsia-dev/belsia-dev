@@ -71,7 +71,7 @@
 
 <div align="center">
 
-<a href="https://discord.com/users/sia.dev"><img src="https://img.shields.io/badge/Discord-belsia__dev-000000?style=for-the-badge&logo=discord&logoColor=white&labelColor=000000" alt="Discord" /></a>
+<a href="https://discord.com/users/belsia.dev"><img src="https://img.shields.io/badge/Discord-belsia__dev-000000?style=for-the-badge&logo=discord&logoColor=white&labelColor=000000" alt="Discord" /></a>
 <a href="https://github.com/belsia-dev"><img src="https://img.shields.io/badge/GitHub-belsia--dev-000000?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" alt="GitHub" /></a>
 
 </div>
