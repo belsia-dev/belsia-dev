@@ -1,36 +1,29 @@
-name: GitHub Snake
+name: Generate snake
 
 on:
   schedule:
-    - cron: '0 0 * * *'  
-  workflow_dispatch:     
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
 
 jobs:
-  build:
+  generate:
     runs-on: ubuntu-latest
-
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v3
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v3
+      - uses: Platane/snk/svg-only@v3
         with:
-          node-version: '20'
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg
+            dist/github-snake-dark.svg?palette=github-dark
 
-      - name: Make output folder
-        run: mkdir -p output
-
-      - name: Generate GitHub Snake SVGs
-        run: |
-          npm install -g @platane/snk
-          snk belsia-dev --theme dark --output output/github-snake-dark.svg
-          snk belsia-dev --theme light --output output/github-snake.svg
-
-      - name: Commit and Push Snake SVGs
-        run: |
-          git config --local user.name "github-actions[bot]"
-          git config --local user.email "github-actions[bot]@users.noreply.github.com"
-          git add output/github-snake*.svg
-          git commit -m "Update GitHub Snake" || echo "No changes to commit"
-          git push
+      - uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
