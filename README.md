@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="belsia@dev terminal" />
+<img src="banner.svg" width="100%" alt="belsia@dev terminal" />
 
 <div align="center">
 
