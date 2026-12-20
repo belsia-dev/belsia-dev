@@ -53,7 +53,7 @@
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=belsia-dev&bg_color=000000&color=8a8a8a&line=ffffff&point=ffffff&area=true&area_color=2b2b2b&hide_border=true&custom_title=commits" width="100%" alt="Commit activity" />
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=belsia-dev&bg_color=000000&color=8a8a8a&line=ffffff&point=ffffff&area=true&area_color=2b2b2b&hide_border=true&custom_title=commits%22" width="100%" alt="Commit activity" />
 
 <br/>
 
