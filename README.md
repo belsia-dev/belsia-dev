@@ -27,10 +27,14 @@
 
 <a href="https://github.com/belsia-dev/Self-DNS"><img src="https://github-readme-stats.vercel.app/api/pin/?username=belsia-dev&repo=Self-DNS&bg_color=000000&border_color=2b2b2b&title_color=ffffff&icon_color=ffffff&text_color=a0a0a0&border_radius=0&description_lines_count=3" alt="Self-DNS" width="48%" /></a>
 <a href="https://github.com/belsia-dev/aegis"><img src="https://github-readme-stats.vercel.app/api/pin/?username=belsia-dev&repo=aegis&bg_color=000000&border_color=2b2b2b&title_color=ffffff&icon_color=ffffff&text_color=a0a0a0&border_radius=0&description_lines_count=3" alt="Aegis" width="48%" /></a>
+<a href="https://github.com/belsia-dev/B-kernel"><img src="https://github-readme-stats.vercel.app/api/pin/?username=belsia-dev&repo=B-kernel&bg_color=000000&border_color=2b2b2b&title_color=ffffff&icon_color=ffffff&text_color=a0a0a0&border_radius=0&description_lines_count=3" alt="Aegis" width="48%" /></a>
 
 </div>
 
 **Self-DNS** is HERE: fast, secure DNS you host yourself.
+**AEGIS** is here: great alternative for fail2ban.
+-- Note: Those two applications are deprecated.
+
 
 <img src="divider.svg" width="100%" alt="" />
 
