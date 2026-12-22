@@ -48,7 +48,7 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=belsia-dev&show_icons=true&bg_color=000000&border_color=2b2b2b&title_color=ffffff&text_color=a0a0a0&border_radius=0&layout=compact" height="200" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api?username=belsia-dev&show_icons=true&bg_color=000000&border_color=2b2b2b&title_color=ffffff&text_color=a0a0a0&border_radius=0&layout=compact" height="230" alt="GitHub stats" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=belsia-dev&bg_color=000000&border_color=2b2b2b&title_color=ffffff&text_color=a0a0a0&border_radius=0&langs_count=6&layout=compact" height="200" alt="Top languages" />
 
 <br/><br/>
