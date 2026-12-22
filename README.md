@@ -27,15 +27,16 @@
 
 <a href="https://github.com/belsia-dev/Self-DNS"><img src="https://github-readme-stats.vercel.app/api/pin/?username=belsia-dev&repo=Self-DNS&bg_color=000000&border_color=2b2b2b&title_color=ffffff&icon_color=ffffff&text_color=a0a0a0&border_radius=0&description_lines_count=3" alt="Self-DNS" width="48%" /></a>
 <a href="https://github.com/belsia-dev/aegis"><img src="https://github-readme-stats.vercel.app/api/pin/?username=belsia-dev&repo=aegis&bg_color=000000&border_color=2b2b2b&title_color=ffffff&icon_color=ffffff&text_color=a0a0a0&border_radius=0&description_lines_count=3" alt="Aegis" width="48%" /></a>
-<a href="https://github.com/belsia-dev/B-kernel"><img src="https://github-readme-stats.vercel.app/api/pin/?username=belsia-dev&repo=B-kernel&bg_color=000000&border_color=2b2b2b&title_color=ffffff&icon_color=ffffff&text_color=a0a0a0&border_radius=0&description_lines_count=3" alt="Aegis" width="48%" /></a>
+<a href="https://github.com/belsia-dev/B-kernel"><img src="https://github-readme-stats.vercel.app/api/pin/?username=belsia-dev&repo=B-kernel&bg_color=000000&border_color=2b2b2b&title_color=ffffff&icon_color=ffffff&text_color=a0a0a0&border_radius=0&description_lines_count=3" alt="B-kernel" width="48%" /></a>
+<a href="https://github.com/belsia-dev/awesome-svgs"><img src="https://github-readme-stats.vercel.app/api/pin/?username=belsia-dev&repo=awesome-svgs&bg_color=000000&border_color=2b2b2b&title_color=ffffff&icon_color=ffffff&text_color=a0a0a0&border_radius=0&description_lines_count=3" alt="Awesome-SVGs" width="48%" /></a>
 
 </div>
 
-**Self-DNS** is HERE: fast, secure DNS you host yourself.
-**AEGIS** is here: great alternative for fail2ban.
--- Note: Those two applications are deprecated.
+- **Self-DNS** is HERE: fast, secure DNS you host yourself.
+- **AEGIS** is here: great alternative for fail2ban.
+* -- Note: Those two applications are deprecated.
 
-
+**awesome svgs and B-kernel is in development progress**
 <img src="divider.svg" width="100%" alt="" />
 
 ## Stack
@@ -48,12 +49,12 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=belsia-dev&show_icons=true&bg_color=000000&border_color=2b2b2b&title_color=ffffff&text_color=a0a0a0&border_radius=0&layout=compact" height="230" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=belsia-dev&bg_color=000000&border_color=2b2b2b&title_color=ffffff&text_color=a0a0a0&border_radius=0&langs_count=6&layout=compact" height="230" alt="Top languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=belsia-dev&show_icons=true&bg_color=000000&border_color=2b2b2b&title_color=ffffff&text_color=a0a0a0&border_radius=0&layout=compact" height="200" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=belsia-dev&bg_color=000000&border_color=2b2b2b&title_color=ffffff&text_color=a0a0a0&border_radius=0&langs_count=6&layout=compact" height="200" alt="Top languages" />
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com/?user=belsia-dev&background=000000&border=2b2b2b&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&currStreakNum=ffffff&sideNums=ffffff&sideLabels=8a8a8a&dates=8a8a8a&stroke=2b2b2b&border_radius=0" width="780" alt="Contribution streak" />
+<img src="https://streak-stats.demolab.com/?user=belsia-dev&background=000000&border=2b2b2b&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&currStreakNum=ffffff&sideNums=ffffff&sideLabels=8a8a8a&dates=8a8a8a&stroke=2b2b2b&border_radius=0" width="850" alt="Contribution streak" />
 
 <br/><br/>
 
