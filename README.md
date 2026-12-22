@@ -53,7 +53,7 @@
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com/?user=belsia-dev&background=000000&border=2b2b2b&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&currStreakNum=ffffff&sideNums=ffffff&sideLabels=8a8a8a&dates=8a8a8a&stroke=2b2b2b&border_radius=0" width="850" alt="Contribution streak" />
+<img src="https://streak-stats.demolab.com/?user=belsia-dev&background=000000&border=2b2b2b&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&currStreakNum=ffffff&sideNums=ffffff&sideLabels=8a8a8a&dates=8a8a8a&stroke=2b2b2b&border_radius=0" width="780" alt="Contribution streak" />
 
 <br/><br/>
 
