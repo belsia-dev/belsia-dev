@@ -48,12 +48,12 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=belsia-dev&show_icons=true&bg_color=000000&border_color=2b2b2b&title_color=ffffff&text_color=a0a0a0&border_radius=0" height="180" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=belsia-dev&bg_color=000000&border_color=2b2b2b&title_color=ffffff&text_color=a0a0a0&border_radius=0&langs_count=6" height="180" alt="Top languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=belsia-dev&show_icons=true&bg_color=000000&border_color=2b2b2b&title_color=ffffff&text_color=a0a0a0&border_radius=0&layout=compact" height="200" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=belsia-dev&bg_color=000000&border_color=2b2b2b&title_color=ffffff&text_color=a0a0a0&border_radius=0&langs_count=6&layout=compact" height="200" alt="Top languages" />
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com/?user=belsia-dev&background=000000&border=2b2b2b&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&currStreakNum=ffffff&sideNums=ffffff&sideLabels=8a8a8a&dates=8a8a8a&stroke=2b2b2b&border_radius=0" width="560" alt="Contribution streak" />
+<img src="https://streak-stats.demolab.com/?user=belsia-dev&background=000000&border=2b2b2b&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&currStreakNum=ffffff&sideNums=ffffff&sideLabels=8a8a8a&dates=8a8a8a&stroke=2b2b2b&border_radius=0" width="850" alt="Contribution streak" />
 
 <br/><br/>
 
