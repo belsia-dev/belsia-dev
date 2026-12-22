@@ -36,7 +36,7 @@
 - **AEGIS** is here: great alternative for fail2ban.
 * -- Note: Those two applications are deprecated.
 
-**awesome svgs and B-kernel is in development progress**
+## **awesome svgs and B-kernel is in development progress**
 <img src="divider.svg" width="100%" alt="" />
 
 ## Stack
